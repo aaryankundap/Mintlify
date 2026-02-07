@@ -1,0 +1,42 @@
+nav a {
+    text-decoration: none;
+}
+
+nav {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.nav-links {
+    display: flex;
+    gap:30px;
+    font-weight: bold;
+}
+
+.contact-btn {
+    
+    border-radius: 20px;
+    padding: 5px 10px;
+    border-radius: none;
+}
+
+.start-btn {
+    color: white;
+    border-radius: 20px;
+    padding: 5px 10px;
+    border-radius: none;
+    background-color: black;
+}
+
+.main-text {
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 60px;
+}
+.hero-section-text{
+    display: flex;
+    justify-content: center;
+}
